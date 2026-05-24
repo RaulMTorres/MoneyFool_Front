@@ -86,7 +86,7 @@ function SpentList() {
 
   return (
     <div style={{ padding: '2rem' }}>
-      <h2>Gastos Mensuales</h2>
+      <h2>Movimientos</h2>
 
       {displayError && (
         <CAlert color="danger" dismissible onClose={() => { setActionError(''); setError('') }} style={{ marginBottom: '1rem' }}>

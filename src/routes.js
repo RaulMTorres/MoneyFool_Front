@@ -15,11 +15,11 @@ const EditUserForm = React.lazy(() => import('./views/account/EditUserForm'))
 const ChangePasswordForm = React.lazy(() => import('./views/account/ChangePasswordForm'))
 
 const routes = [
-  { path: '/', exact: true, name: 'Home' },
-  { path: '/dashboard', name: 'Dashboard', element: Dashboard },
+  { path: '/', exact: true, name: 'Home' }, 
+  { path: '/dashboard', name: 'Informe de gastos', element: Dashboard },
 
   // Spent
-  { path: '/spent', name: 'Spent', element: Spent },
+  { path: '/spent', name: 'Movimientos', element: Spent },
   { path: '/spent/create', name: 'SpentCreate', element: SpentCreate },
   { path: '/spent/:id', name: 'SpentDetail', element: SpentDetail },
   { path: '/spent/:id/details/edit', name: 'SpentTecnicalDetailsForm', element: SpentTecnicalDetailsForm },
